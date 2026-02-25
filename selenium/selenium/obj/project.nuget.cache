@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "XQOoiaroIVE=",
+  "success": true,
+  "projectFilePath": "C:\\cs-work\\cs-work\\selenium\\selenium\\selenium.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\alopo\\.nuget\\packages\\selenium.webdriver\\4.41.0\\selenium.webdriver.4.41.0.nupkg.sha512",
+    "C:\\Users\\alopo\\.nuget\\packages\\selenium.webdriver.chromedriver\\145.0.7632.7700\\selenium.webdriver.chromedriver.145.0.7632.7700.nupkg.sha512",
+    "C:\\Users\\alopo\\.nuget\\packages\\seleniumextras.waithelpers\\1.0.2\\seleniumextras.waithelpers.1.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
